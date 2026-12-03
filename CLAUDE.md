@@ -1,7 +1,7 @@
 # rexplained-media
 
 Public staging area for studio videos on their way to Metricool. Not a source repo: the studio code lives in
-`dcknowles04/Appeal-Agent`, folder `studio/` (see `studio/CLAUDE.md`, "Publishing an episode").
+`dcknowles04/youtube-automation` (see its CLAUDE.md, "Publishing an episode").
 
 - Video and images are stored with **Git LFS** (`.gitattributes`), so 4K masters go up uncompressed by size limits.
 - Metricool needs a public URL. Use the LFS media URL, not raw.githubusercontent.com (that serves the small LFS
